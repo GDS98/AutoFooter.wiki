@@ -12,7 +12,6 @@ var showCopyright       = true;
 var copyrightProfile    = 0;
 var showTime            = true;
 var parseAsParagraph    = false; 
-
 var finalString         = "AutoFooter Inc. All rights reserved.";
 ```
 
