@@ -4,6 +4,7 @@ You can customize your footer properties changing the settings vars
 
 ```javascript
 // Settings for AutoFooter module.
+var fromYear            = 2001;
 var showRange           = true;   
 var showMiddleChar      = true;
 var middleChar          = "-";
@@ -14,7 +15,10 @@ var parseAsParagraph    = false;
 ```
 
 
-
+#### **`fromYear`**
+Value type: int<br>
+Input range: <= `CurrentYear`<br>
+Description: Used to determine range, it's your company foundation year<br><br>
 
 #### **`showRange`**
 Value type: boolean<br>
