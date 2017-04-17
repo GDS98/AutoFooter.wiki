@@ -12,6 +12,8 @@ var showCopyright       = true;
 var copyrightProfile    = 0;
 var showTime            = true;
 var parseAsParagraph    = false; 
+
+var finalString         = "AutoFooter Inc. All rights reserved.";
 ```
 
 
@@ -67,3 +69,8 @@ Value type: boolean<br>
 Default state: false<br>
 Input range: true, false<br>
 Description: Parse the footer text as an html &lt;p&gt; paragraph<br><br>
+
+#### **`finalString`**
+Value type: String<br>
+Input range: Infinite<br>
+Description: String appended to the footer's ending<br><br>
