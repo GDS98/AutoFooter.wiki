@@ -1,6 +1,6 @@
-AutoFooter is deeply customizable, infact the script have a lot of options that can be used to generate different footers and give to them a professional and clear aspect.
+AutoFooter is deeply customizable, the script has a lot of options that can be used to generate different footers and to choose the most professional and clear aspect.
 
-You can customize your footer properties changing the settings vars
+You can customize your footer properties changing the following variables
 
 ```javascript
 // Settings for AutoFooter module.
